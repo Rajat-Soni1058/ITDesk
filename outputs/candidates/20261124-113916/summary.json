@@ -1,0 +1,164 @@
+{
+  "cat_model": "Linear SVC",
+  "cat_accuracy": 0.8158,
+  "cat_macro_f1": 0.7868,
+  "cat_weighted_f1": 0.8154,
+  "pri_model": "Linear SVC",
+  "pri_accuracy": 0.9056,
+  "pri_macro_f1": 0.8916,
+  "pri_weighted_f1": 0.9056,
+  "n_train": 1572,
+  "n_test": 657,
+  "n_features": 1376,
+  "categories": [
+    "Active Directory",
+    "Computer-Services",
+    "Eol",
+    "Fileservice",
+    "O365",
+    "Software",
+    "Support General"
+  ],
+  "priorities": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "cat_report": {
+    "Active Directory": {
+      "precision": 0.6304347826086957,
+      "recall": 0.5918367346938775,
+      "f1-score": 0.6105263157894737,
+      "support": 49.0
+    },
+    "Computer-Services": {
+      "precision": 0.875,
+      "recall": 0.6829268292682927,
+      "f1-score": 0.7671232876712328,
+      "support": 41.0
+    },
+    "Eol": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 58.0
+    },
+    "Fileservice": {
+      "precision": 0.9635036496350365,
+      "recall": 0.9565217391304348,
+      "f1-score": 0.96,
+      "support": 138.0
+    },
+    "O365": {
+      "precision": 0.7040816326530612,
+      "recall": 0.75,
+      "f1-score": 0.7263157894736842,
+      "support": 92.0
+    },
+    "Software": {
+      "precision": 0.631578947368421,
+      "recall": 0.6206896551724138,
+      "f1-score": 0.6260869565217392,
+      "support": 58.0
+    },
+    "Support General": {
+      "precision": 0.8034934497816594,
+      "recall": 0.832579185520362,
+      "f1-score": 0.8177777777777778,
+      "support": 221.0
+    },
+    "accuracy": 0.8158295281582952,
+    "macro avg": {
+      "precision": 0.8011560660066964,
+      "recall": 0.7763648776836257,
+      "f1-score": 0.7868328753191296,
+      "support": 657.0
+    },
+    "weighted avg": {
+      "precision": 0.8169085990116559,
+      "recall": 0.8158295281582952,
+      "f1-score": 0.8153893900562152,
+      "support": 657.0
+    }
+  },
+  "pri_report": {
+    "High": {
+      "precision": 0.8648648648648649,
+      "recall": 0.8275862068965517,
+      "f1-score": 0.8458149779735683,
+      "support": 116.0
+    },
+    "Low": {
+      "precision": 0.8588957055214724,
+      "recall": 0.958904109589041,
+      "f1-score": 0.9061488673139159,
+      "support": 146.0
+    },
+    "Medium": {
+      "precision": 0.9373368146214099,
+      "recall": 0.9088607594936708,
+      "f1-score": 0.922879177377892,
+      "support": 395.0
+    },
+    "accuracy": 0.9056316590563166,
+    "macro avg": {
+      "precision": 0.8870324616692491,
+      "recall": 0.8984503586597544,
+      "f1-score": 0.8916143408884588,
+      "support": 657.0
+    },
+    "weighted avg": {
+      "precision": 0.9071098007700399,
+      "recall": 0.9056316590563166,
+      "f1-score": 0.9055548662664126,
+      "support": 657.0
+    }
+  },
+  "priority_type": "rule-derived heuristic labels",
+  "data_split": "supplied train/test CSVs",
+  "model_selection_metric": "cross-validated macro-F1",
+  "cat_cv": [
+    {
+      "model": "Logistic Regression",
+      "mean": 0.793145429532298,
+      "std": 0.02786775331628159
+    },
+    {
+      "model": "Linear SVC",
+      "mean": 0.7943765056623253,
+      "std": 0.018972426126277406
+    },
+    {
+      "model": "Naive Bayes",
+      "mean": 0.7695324670552424,
+      "std": 0.022120484596337583
+    },
+    {
+      "model": "Random Forest",
+      "mean": 0.6943099417743682,
+      "std": 0.023591395839744986
+    }
+  ],
+  "pri_cv": [
+    {
+      "model": "Logistic Regression",
+      "mean": 0.882251048474988,
+      "std": 0.019102661087192607
+    },
+    {
+      "model": "Linear SVC",
+      "mean": 0.9014889210065717,
+      "std": 0.0038201243738951716
+    },
+    {
+      "model": "Naive Bayes",
+      "mean": 0.8686965973628713,
+      "std": 0.013087936901311957
+    },
+    {
+      "model": "Random Forest",
+      "mean": 0.8729766392095225,
+      "std": 0.012253949725608133
+    }
+  ]
+}

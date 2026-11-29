@@ -1,0 +1,113 @@
+{
+  "cat_model": "Linear SVC",
+  "cat_accuracy": 0.8296,
+  "pri_model": "Linear SVC",
+  "pri_accuracy": 0.9148,
+  "n_train": 1783,
+  "n_test": 446,
+  "n_features": 2186,
+  "categories": [
+    "Active Directory",
+    "Computer-Services",
+    "Eol",
+    "Fileservice",
+    "O365",
+    "Software",
+    "Support General"
+  ],
+  "priorities": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "cat_report": {
+    "Active Directory": {
+      "precision": 0.7,
+      "recall": 0.4375,
+      "f1-score": 0.5384615384615384,
+      "support": 32.0
+    },
+    "Computer-Services": {
+      "precision": 0.9,
+      "recall": 0.6428571428571429,
+      "f1-score": 0.75,
+      "support": 14.0
+    },
+    "Eol": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 13.0
+    },
+    "Fileservice": {
+      "precision": 0.9708029197080292,
+      "recall": 0.910958904109589,
+      "f1-score": 0.9399293286219081,
+      "support": 146.0
+    },
+    "O365": {
+      "precision": 0.6981132075471698,
+      "recall": 0.74,
+      "f1-score": 0.7184466019417476,
+      "support": 50.0
+    },
+    "Software": {
+      "precision": 0.8055555555555556,
+      "recall": 0.7631578947368421,
+      "f1-score": 0.7837837837837838,
+      "support": 38.0
+    },
+    "Support General": {
+      "precision": 0.7627118644067796,
+      "recall": 0.8823529411764706,
+      "f1-score": 0.8181818181818182,
+      "support": 153.0
+    },
+    "accuracy": 0.8295964125560538,
+    "macro avg": {
+      "precision": 0.8338833638882192,
+      "recall": 0.7681181261257206,
+      "f1-score": 0.7926861529986853,
+      "support": 446.0
+    },
+    "weighted avg": {
+      "precision": 0.8339661726907605,
+      "recall": 0.8295964125560538,
+      "f1-score": 0.8270143122696348,
+      "support": 446.0
+    }
+  },
+  "pri_report": {
+    "High": {
+      "precision": 0.7924528301886793,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.7850467289719626,
+      "support": 54.0
+    },
+    "Low": {
+      "precision": 0.8676470588235294,
+      "recall": 0.8805970149253731,
+      "f1-score": 0.8740740740740741,
+      "support": 67.0
+    },
+    "Medium": {
+      "precision": 0.9446153846153846,
+      "recall": 0.9446153846153846,
+      "f1-score": 0.9446153846153846,
+      "support": 325.0
+    },
+    "accuracy": 0.9147982062780269,
+    "macro avg": {
+      "precision": 0.8682384245425311,
+      "recall": 0.8676633924395118,
+      "f1-score": 0.867912062553807,
+      "support": 446.0
+    },
+    "weighted avg": {
+      "precision": 0.9146296093528368,
+      "recall": 0.9147982062780269,
+      "f1-score": 0.9146983998373295,
+      "support": 446.0
+    }
+  }
+}
